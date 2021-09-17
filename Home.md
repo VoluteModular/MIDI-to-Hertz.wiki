@@ -7,4 +7,3 @@ Perfboard verstion:
 ![](https://github.com/VoluteModular/MIDI-to-Hertz/blob/main/MIDI-HERTZ-PERFBOARD.jpg)
 
 BOM:
-[BOM](https://github.com/VoluteModular/MIDI-to-Hertz/blob/main/BOM_MIDI%20to%20Hertz_2021-09-17.xls)
