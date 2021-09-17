@@ -8,7 +8,7 @@ The Arduino reads a midi note and then uses a lookup table to send a voltage out
 The knob in the circuit can be used to tune each note when the arduino is in tuning mode. My process was to press a key on the midi keyboard and have the output come out of a midi synth. Then I used the knob to match the pitch of the PAIA synth. As the knob changes, the Nano sends the 12bit value to the serial port on the PC. I add each value to the table and move on to the next note.
 
 Schematic:
-![](https://github.com/VoluteModular/MIDI-to-Hertz/blob/main/Schematic_MIDI%20to%20Hertz-2021-09-17.png)
+![](https://github.com/VoluteModular/MIDI-to-Hertz/blob/main/Schematic_MIDI%20to%20Hertz--2021-09-17.png)
 
 Perfboard verstion:
 ![](https://github.com/VoluteModular/MIDI-to-Hertz/blob/main/MIDI-HERTZ-PERFBOARD.jpg)
