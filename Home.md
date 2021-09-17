@@ -1,7 +1,7 @@
 Simple, Low cost MIDI to Hz/Octave converter.
 
 I created this circuit to convert MIDI into the older Hertz/Octave so that I can use my PAIA synthesizer modules.
-The project uses an Arduino Nano and a SparkFun MCP4725 I2C DAC Breakout board.
+The project uses an Arduino Nano and a SparkFun MCP4725 I2C DAC Breakout board. Since the DAC only outputs 5V, you only get around a 3 octaves of usable range.
 
 The Arduino reads a midi note and then uses a lookup table to send a voltage out of the DAC board. I could have just used an exponential formula to get the voltage, but I figured I would use the look up table to tune each note to my system. This worked well for me.
 
